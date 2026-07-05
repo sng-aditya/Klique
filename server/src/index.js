@@ -8,11 +8,16 @@ const app = express();
 const httpServer = createServer(app);
 
 // CORS config — allow Vite dev server and production origins
-const allowedOrigins = [
+const rawOrigins = [
   'http://localhost:5173',
   'http://localhost:4173',
+  'https://kliquefun.netlify.app',
   process.env.CLIENT_URL,
-].filter(Boolean);
+];
+
+const allowedOrigins = rawOrigins
+  .filter(Boolean)
+  .map(origin => origin.replace(/\/$/, '').trim());
 
 app.use(cors({
   origin: allowedOrigins,
