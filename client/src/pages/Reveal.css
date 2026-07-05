@@ -1,0 +1,272 @@
+/* ═══════════════════════════════════════════
+   REVEAL PAGE
+   ═══════════════════════════════════════════ */
+
+.reveal-header {
+  text-align: center;
+  margin-bottom: var(--space-6);
+}
+
+.reveal-round-badge {
+  display: inline-block;
+  padding: var(--space-1) var(--space-4);
+  background: var(--bg-glass-strong);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-full);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-3);
+}
+
+.reveal-question {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+/* ─── Team Cards ─── */
+.reveal-teams {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.reveal-team-card {
+  background: var(--bg-glass);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+  border-left: 4px solid var(--team-color);
+  transition: all var(--duration-normal) ease;
+}
+
+.reveal-team-card.perfect-sync {
+  background: rgba(16, 185, 129, 0.06);
+  border-color: var(--accent-emerald);
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.15);
+}
+
+.reveal-team-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-3);
+}
+
+.reveal-team-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.reveal-team-name {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+}
+
+.reveal-score-pill {
+  padding: var(--space-1) var(--space-3);
+  background: rgba(124, 58, 237, 0.15);
+  border-radius: var(--radius-full);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  color: var(--primary-light);
+}
+
+/* ─── Sync ─── */
+.reveal-sync {
+  margin-bottom: var(--space-4);
+}
+
+.sync-perfect {
+  font-size: var(--fs-xl);
+  font-weight: 800;
+  color: var(--accent-emerald);
+  text-align: center;
+  padding: var(--space-2);
+  background: rgba(16, 185, 129, 0.1);
+  border-radius: var(--radius-lg);
+}
+
+.sync-count {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+/* ─── Answers ─── */
+.reveal-answers {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.reveal-answer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--bg-glass);
+}
+
+.answer-matched {
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.answer-different {
+  opacity: 0.7;
+}
+
+.reveal-answer-player {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.player-avatar-sm {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  background: var(--bg-glass-strong);
+  border: 2px solid;
+  color: var(--text-primary);
+  flex-shrink: 0;
+}
+
+.reveal-player-name {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+
+.reveal-answer-text {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.text-matched {
+  color: var(--accent-emerald);
+}
+
+.text-different {
+  color: var(--text-muted);
+}
+
+.match-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+}
+
+/* ─── Leaderboard ─── */
+.reveal-leaderboard {
+  padding: var(--space-5);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  margin-bottom: var(--space-6);
+}
+
+.reveal-lb-title {
+  font-size: var(--fs-base);
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-4);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.reveal-lb-bars {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.reveal-lb-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.reveal-lb-rank {
+  width: 24px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+.reveal-lb-bar-container {
+  flex: 1;
+  position: relative;
+  height: 32px;
+  background: var(--bg-glass);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.reveal-lb-bar {
+  height: 100%;
+  border-radius: var(--radius-md);
+  opacity: 0.6;
+}
+
+.reveal-lb-team-name {
+  position: absolute;
+  left: var(--space-3);
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+  text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+}
+
+.reveal-lb-score {
+  min-width: 50px;
+  text-align: right;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-base);
+  color: var(--text-primary);
+}
+
+/* ─── Actions ─── */
+.reveal-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.reveal-next-btn {
+  width: 100%;
+  max-width: 400px;
+}
+
+.reveal-waiting {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  animation: pulse 2s ease-in-out infinite;
+}

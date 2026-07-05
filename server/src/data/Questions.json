@@ -1,0 +1,529 @@
+{
+  "categories": [
+    {
+      "name": "Friends",
+      "questions": [
+        {
+          "id": "FR001",
+          "question": "Your friend suddenly becomes famous. What is the most likely reason?",
+          "options": ["Acting", "Business success", "Sports", "Viral meme"]
+        },
+        {
+          "id": "FR002",
+          "question": "A friend has not replied for 3 days. What happened?",
+          "options": ["Busy", "Forgot", "Ignoring everyone", "Lost their phone"]
+        },
+        {
+          "id": "FR003",
+          "question": "Who usually becomes the leader in a group trip?",
+          "options": ["Planner", "Rich friend", "Confident friend", "Most responsible friend"]
+        },
+        {
+          "id": "FR004",
+          "question": "The biggest friendship red flag is:",
+          "options": ["Breaking trust", "Never making plans", "Always complaining", "Being selfish"]
+        },
+        {
+          "id": "FR005",
+          "question": "A perfect hangout means:",
+          "options": ["Food", "Movies", "Travel", "Just talking"]
+        },
+        {
+          "id": "FR006",
+          "question": "Your group opens a business. What would it be?",
+          "options": ["Restaurant", "Tech startup", "Content channel", "Clothing brand"]
+        },
+        {
+          "id": "FR007",
+          "question": "Most important quality in a friend?",
+          "options": ["Loyalty", "Humor", "Honesty", "Support"]
+        },
+        {
+          "id": "FR008",
+          "question": "Your group gets lost somewhere. First reaction?",
+          "options": ["Panic", "Find solution", "Make jokes", "Blame someone"]
+        },
+        {
+          "id": "FR009",
+          "question": "Who survives longest alone?",
+          "options": ["Smart person", "Strong person", "Calm person", "Rich person"]
+        },
+        {
+          "id": "FR010",
+          "question": "Best group memory usually comes from:",
+          "options": ["Trips", "Random talks", "Parties", "Problems together"]
+        },
+        {
+          "id": "FR011",
+          "question": "Friend borrows money and forgets. You:",
+          "options": ["Remind them", "Ignore it", "Joke about it", "Get angry"]
+        },
+        {
+          "id": "FR012",
+          "question": "Your group chat is mostly:",
+          "options": ["Memes", "Planning", "Arguments", "Random thoughts"]
+        },
+        {
+          "id": "FR013",
+          "question": "Most annoying friend habit:",
+          "options": ["Always late", "Cancels plans", "Talks too much", "Never replies"]
+        },
+        {
+          "id": "FR014",
+          "question": "Best surprise from friends:",
+          "options": ["Gift", "Party", "Emotional message", "Trip plan"]
+        },
+        {
+          "id": "FR015",
+          "question": "Every friend group needs:",
+          "options": ["Funny one", "Smart one", "Responsible one", "Crazy one"]
+        },
+        {
+          "id": "FR016",
+          "question": "Your team gets ₹10 lakh together. Spend on:",
+          "options": ["Vacation", "Investment", "Business", "Party"]
+        },
+        {
+          "id": "FR017",
+          "question": "Friendship is mostly built on:",
+          "options": ["Trust", "Time", "Similar interests", "Experiences"]
+        },
+        {
+          "id": "FR018",
+          "question": "A boring party needs:",
+          "options": ["Music", "Food", "Games", "New people"]
+        },
+        {
+          "id": "FR019",
+          "question": "Most likely group fight reason:",
+          "options": ["Money", "Plans", "Misunderstanding", "Ego"]
+        },
+        {
+          "id": "FR020",
+          "question": "Best friend nickname style:",
+          "options": ["Funny", "Embarrassing", "Cute", "Random"]
+        }
+      ]
+    },
+    {
+      "name": "Office",
+      "questions": [
+        {
+          "id": "OF001",
+          "question": "Monday morning meeting. Your mood?",
+          "options": ["Dead inside", "Caffeinated and ready", "Still asleep mentally", "Already planning lunch"]
+        },
+        {
+          "id": "OF002",
+          "question": "Best part of office life:",
+          "options": ["Salary day", "Office friendships", "Free coffee", "Leaving at 6"]
+        },
+        {
+          "id": "OF003",
+          "question": "Your laptop dies during a presentation. You:",
+          "options": ["Panic", "Wing it without slides", "Blame IT", "Use someone else's laptop"]
+        },
+        {
+          "id": "OF004",
+          "question": "The office printer is always:",
+          "options": ["Jammed", "Out of ink", "Missing", "Working perfectly (said no one)"]
+        },
+        {
+          "id": "OF005",
+          "question": "Ideal boss quality:",
+          "options": ["Understanding", "Leads by example", "Gives freedom", "Funny"]
+        },
+        {
+          "id": "OF006",
+          "question": "Office potluck — you bring:",
+          "options": ["Homemade food", "Store-bought snacks", "Drinks", "Just your appetite"]
+        },
+        {
+          "id": "OF007",
+          "question": "Reply-all email disaster. First thought?",
+          "options": ["Not my problem", "Screenshot it", "Feel bad for them", "Happened to me once"]
+        },
+        {
+          "id": "OF008",
+          "question": "Dream office perk:",
+          "options": ["Work from home forever", "Unlimited vacation", "Free meals", "4-day work week"]
+        },
+        {
+          "id": "OF009",
+          "question": "Most annoying coworker habit:",
+          "options": ["Loud calls", "Stealing food", "Micromanaging", "Never-ending meetings"]
+        },
+        {
+          "id": "OF010",
+          "question": "You win the lottery. Do you still work?",
+          "options": ["Quit immediately", "Finish the week gracefully", "Stay but do nothing", "Start my own thing"]
+        },
+        {
+          "id": "OF011",
+          "question": "Best excuse for being late:",
+          "options": ["Traffic", "Alarm didn't ring", "Had a meeting (lie)", "Just walk in confidently"]
+        },
+        {
+          "id": "OF012",
+          "question": "WFH vs Office — honest answer:",
+          "options": ["WFH forever", "Office for socializing", "Hybrid is perfect", "Anywhere with good WiFi"]
+        },
+        {
+          "id": "OF013",
+          "question": "Team building activity you'd actually enjoy:",
+          "options": ["Escape room", "Paintball", "Karaoke", "Going home early"]
+        },
+        {
+          "id": "OF014",
+          "question": "Slack/Teams message at 11 PM from boss. You:",
+          "options": ["Ignore until morning", "Reply immediately", "Read but don't reply", "Turn off notifications forever"]
+        },
+        {
+          "id": "OF015",
+          "question": "Office kitchen fridge is:",
+          "options": ["A biohazard", "Someone's meal prep museum", "Always empty", "Where food goes to die"]
+        },
+        {
+          "id": "OF016",
+          "question": "\"Quick 5-minute meeting\" actually means:",
+          "options": ["30 minutes minimum", "Could've been an email", "Someone will ramble", "All of the above"]
+        },
+        {
+          "id": "OF017",
+          "question": "Your desk says about you:",
+          "options": ["Clean freak", "Creative chaos", "Plant parent", "Just a laptop, nothing else"]
+        },
+        {
+          "id": "OF018",
+          "question": "If your company had a mascot, it would be:",
+          "options": ["Sloth", "Caffeinated squirrel", "Golden retriever", "Corporate robot"]
+        },
+        {
+          "id": "OF019",
+          "question": "End of year review feels like:",
+          "options": ["Exam results", "A therapy session", "Performance art", "A formality"]
+        },
+        {
+          "id": "OF020",
+          "question": "Office romance — your take?",
+          "options": ["Absolutely not", "Secretly exciting", "Depends on the person", "Already happened"]
+        }
+      ]
+    },
+    {
+      "name": "Deep",
+      "questions": [
+        {
+          "id": "DP001",
+          "question": "What matters more in life?",
+          "options": ["Being happy", "Being successful", "Being remembered", "Being free"]
+        },
+        {
+          "id": "DP002",
+          "question": "If you could know one truth about the universe:",
+          "options": ["Is there life after death?", "Are we alone in the universe?", "What is consciousness?", "Does free will exist?"]
+        },
+        {
+          "id": "DP003",
+          "question": "Your biggest fear is actually:",
+          "options": ["Being forgotten", "Failing publicly", "Losing loved ones", "Never reaching potential"]
+        },
+        {
+          "id": "DP004",
+          "question": "What would you sacrifice for guaranteed success?",
+          "options": ["Time", "Relationships", "Health", "Nothing — not worth it"]
+        },
+        {
+          "id": "DP005",
+          "question": "Happiness comes from:",
+          "options": ["People you love", "What you achieve", "Inner peace", "New experiences"]
+        },
+        {
+          "id": "DP006",
+          "question": "If you could relive one age forever:",
+          "options": ["Childhood", "Teenage years", "20s", "Right now"]
+        },
+        {
+          "id": "DP007",
+          "question": "The hardest thing about growing up:",
+          "options": ["Losing innocence", "Responsibilities", "Drifting from friends", "Understanding yourself"]
+        },
+        {
+          "id": "DP008",
+          "question": "Would you rather know how or when you die?",
+          "options": ["How", "When", "Neither — ignorance is bliss", "Both — I can handle it"]
+        },
+        {
+          "id": "DP009",
+          "question": "What defines a person more?",
+          "options": ["Their choices", "Their struggles", "Their relationships", "Their values"]
+        },
+        {
+          "id": "DP010",
+          "question": "If everyone's thoughts were visible for a day:",
+          "options": ["World would improve", "Total chaos", "People would finally understand each other", "I'd hide at home"]
+        },
+        {
+          "id": "DP011",
+          "question": "One thing you wish you learned earlier:",
+          "options": ["Self-worth doesn't need validation", "Time is the real currency", "Not everyone will like you", "Failure is just learning"]
+        },
+        {
+          "id": "DP012",
+          "question": "Love or career if you could only master one?",
+          "options": ["Love — career means nothing alone", "Career — love will follow", "Both or nothing", "Neither — just want peace"]
+        },
+        {
+          "id": "DP013",
+          "question": "The universe is mostly:",
+          "options": ["Beautiful and mysterious", "Indifferent to us", "Full of meaning we can't see", "Just chaos with patterns"]
+        },
+        {
+          "id": "DP014",
+          "question": "What would you tell your 10-year-old self?",
+          "options": ["Enjoy it while it lasts", "Don't care what others think", "Be brave more often", "Everything works out"]
+        },
+        {
+          "id": "DP015",
+          "question": "Loneliness is:",
+          "options": ["Being in a crowd but feeling alone", "A necessary phase for growth", "The worst human experience", "Sometimes peaceful"]
+        },
+        {
+          "id": "DP016",
+          "question": "If money didn't exist, you would spend your days:",
+          "options": ["Creating art or music", "Exploring the world", "Helping others", "Learning everything possible"]
+        },
+        {
+          "id": "DP017",
+          "question": "What makes someone truly brave?",
+          "options": ["Facing fear anyway", "Being vulnerable", "Standing alone for what's right", "Admitting they're wrong"]
+        },
+        {
+          "id": "DP018",
+          "question": "Your legacy should be:",
+          "options": ["How you made people feel", "What you built", "The ideas you spread", "The people you raised"]
+        },
+        {
+          "id": "DP019",
+          "question": "Is it better to be kind or honest?",
+          "options": ["Kind — truth can hurt", "Honest — lies hurt more", "Both at the same time", "Depends on the situation"]
+        },
+        {
+          "id": "DP020",
+          "question": "At the end of life, you'll care most about:",
+          "options": ["Relationships", "Experiences", "Impact on others", "Whether you lived authentically"]
+        }
+      ]
+    },
+    {
+      "name": "Funny",
+      "questions": [
+        {
+          "id": "FN001",
+          "question": "You accidentally send a text to your boss instead of your best friend. It says:",
+          "options": ["\"I hate Mondays\"", "\"This meeting is useless\"", "A meme about being lazy", "\"Let's bunk today\""]
+        },
+        {
+          "id": "FN002",
+          "question": "If animals could talk, the rudest one would be:",
+          "options": ["Cat", "Crow", "Monkey", "Parrot"]
+        },
+        {
+          "id": "FN003",
+          "question": "You're stuck in an elevator for 5 hours with one thing:",
+          "options": ["Phone (no signal)", "A stranger who won't stop talking", "A pizza (cold)", "A pillow"]
+        },
+        {
+          "id": "FN004",
+          "question": "Worst superpower to have:",
+          "options": ["Reading minds (can't turn off)", "Flying (afraid of heights)", "Invisibility (clothes don't disappear)", "Super speed (can't stop easily)"]
+        },
+        {
+          "id": "FN005",
+          "question": "If your life had a background song, it would be:",
+          "options": ["Comedy sitcom theme", "Dramatic Bollywood song", "Lo-fi chill beats", "Horror movie music"]
+        },
+        {
+          "id": "FN006",
+          "question": "You time travel to ancient times. You impress everyone with:",
+          "options": ["Fire tricks (lighter)", "Music from your phone", "Drawing future inventions", "Just running — they'd think you're a god"]
+        },
+        {
+          "id": "FN007",
+          "question": "Your Google search history would embarrass you because of:",
+          "options": ["Dumb questions", "Overthinking symptoms", "Stalking crushes", "\"How to adult\""]
+        },
+        {
+          "id": "FN008",
+          "question": "If WiFi was a person, your relationship status would be:",
+          "options": ["It's complicated", "Toxic but can't leave", "Long distance", "True love"]
+        },
+        {
+          "id": "FN009",
+          "question": "Your autopilot mode at home is:",
+          "options": ["Fridge → couch → phone → sleep", "Netflix → snacks → regret", "Overthinking life → sleeping", "Productive for 10 min → scrolling for 3 hours"]
+        },
+        {
+          "id": "FN010",
+          "question": "In a zombie apocalypse, your role would be:",
+          "options": ["The one who dies first", "Accidental hero", "Hiding and surviving", "Starting a zombie fan club"]
+        },
+        {
+          "id": "FN011",
+          "question": "If you had to eat one food forever:",
+          "options": ["Pizza", "Biryani", "Momos", "Maggi"]
+        },
+        {
+          "id": "FN012",
+          "question": "Aliens land on Earth. Your first move?",
+          "options": ["Take a selfie", "Run away", "Offer them chai", "Ask if they have WiFi"]
+        },
+        {
+          "id": "FN013",
+          "question": "You wake up as the opposite gender. First thing you do?",
+          "options": ["Look in the mirror for an hour", "Call your friends", "Go back to sleep — too confused", "Start a YouTube vlog"]
+        },
+        {
+          "id": "FN014",
+          "question": "The most overrated thing in life:",
+          "options": ["Adulting", "Waking up early", "Salads", "Small talk"]
+        },
+        {
+          "id": "FN015",
+          "question": "If your pet could judge you, they'd say:",
+          "options": ["\"You need help\"", "\"Feed me, then we'll talk\"", "\"You're entertaining at least\"", "\"I'm the real boss here\""]
+        },
+        {
+          "id": "FN016",
+          "question": "You become invisible for a day. You:",
+          "options": ["Scare your friends", "Sneak into a movie theatre", "Nap without anyone bothering you", "Find out what people say about you"]
+        },
+        {
+          "id": "FN017",
+          "question": "If your brain had browser tabs, most would be:",
+          "options": ["Random song lyrics", "Embarrassing memories from 5 years ago", "Food ideas", "Fake arguments you're winning"]
+        },
+        {
+          "id": "FN018",
+          "question": "Best excuse to skip a family gathering:",
+          "options": ["\"I'm sick\"", "\"I have work\"", "\"My car broke down\"", "Just don't answer the phone"]
+        },
+        {
+          "id": "FN019",
+          "question": "If you could blame everything on one person, it would be:",
+          "options": ["Your sibling", "Your best friend", "Yourself (but dramatically)", "The government"]
+        },
+        {
+          "id": "FN020",
+          "question": "Your spirit emoji is:",
+          "options": ["🤡", "💀", "😴", "🤷"]
+        }
+      ]
+    },
+    {
+      "name": "Life Choices",
+      "questions": [
+        {
+          "id": "LC001",
+          "question": "You get one wish. Choose:",
+          "options": ["Unlimited money", "Perfect health", "Time control", "Super intelligence"]
+        },
+        {
+          "id": "LC002",
+          "question": "Your dream lifestyle:",
+          "options": ["Rich and famous", "Peaceful life", "Adventure life", "Powerful career"]
+        },
+        {
+          "id": "LC003",
+          "question": "Pick one forever:",
+          "options": ["Love", "Money", "Success", "Freedom"]
+        },
+        {
+          "id": "LC004",
+          "question": "You would rather be:",
+          "options": ["CEO", "Celebrity", "Scientist", "Explorer"]
+        },
+        {
+          "id": "LC005",
+          "question": "Biggest motivation:",
+          "options": ["Family", "Money", "Respect", "Dreams"]
+        },
+        {
+          "id": "LC006",
+          "question": "Hardest thing to lose:",
+          "options": ["Phone", "Friends", "Money", "Memories"]
+        },
+        {
+          "id": "LC007",
+          "question": "Perfect home location:",
+          "options": ["Mountains", "Beach", "Big city", "Village"]
+        },
+        {
+          "id": "LC008",
+          "question": "Choose unlimited supply:",
+          "options": ["Food", "Money", "Energy", "Knowledge"]
+        },
+        {
+          "id": "LC009",
+          "question": "Most valuable skill:",
+          "options": ["Communication", "Creativity", "Leadership", "Discipline"]
+        },
+        {
+          "id": "LC010",
+          "question": "You want people to remember you as:",
+          "options": ["Kind", "Successful", "Intelligent", "Funny"]
+        },
+        {
+          "id": "LC011",
+          "question": "You get ₹1 crore today. What do you buy first?",
+          "options": ["House", "Car", "Travel the world", "Invest it all"]
+        },
+        {
+          "id": "LC012",
+          "question": "If you could master one instrument overnight:",
+          "options": ["Guitar", "Piano", "Drums", "Violin"]
+        },
+        {
+          "id": "LC013",
+          "question": "You can live in any era:",
+          "options": ["Ancient kingdoms", "1960s rock era", "2000s golden internet age", "100 years in the future"]
+        },
+        {
+          "id": "LC014",
+          "question": "One rule you'd add to the world:",
+          "options": ["No lying for 24 hours/week", "Free education everywhere", "4-day work weeks globally", "Everyone must travel once a year"]
+        },
+        {
+          "id": "LC015",
+          "question": "Your retirement plan looks like:",
+          "options": ["Beach house and books", "Traveling non-stop", "Farm life with animals", "Still working on passion projects"]
+        },
+        {
+          "id": "LC016",
+          "question": "If you could only keep one app on your phone:",
+          "options": ["WhatsApp", "YouTube", "Instagram", "Google Maps"]
+        },
+        {
+          "id": "LC017",
+          "question": "You're reborn — choose your country:",
+          "options": ["Japan", "Norway", "USA", "New Zealand"]
+        },
+        {
+          "id": "LC018",
+          "question": "One thing you'd remove from existence:",
+          "options": ["Mosquitoes", "Traffic", "Monday mornings", "Exams"]
+        },
+        {
+          "id": "LC019",
+          "question": "If you had a clone, you'd make them:",
+          "options": ["Go to work", "Exercise for you", "Attend family events", "Study while you chill"]
+        },
+        {
+          "id": "LC020",
+          "question": "The best investment is:",
+          "options": ["Real estate", "Stocks", "Yourself", "Relationships"]
+        }
+      ]
+    }
+  ]
+}
